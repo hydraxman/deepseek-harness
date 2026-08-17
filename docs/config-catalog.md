@@ -318,6 +318,30 @@ Depends on: [`ToolPresentationMode`](subsystems/tools.md)
 
 Source: [`packages/core/agent-tool-presentation/src/index.ts:38`](../packages/core/agent-tool-presentation/src/index.ts)
 
+<a id="deepseek-aidsh-agentknight-gateway-poc"></a>
+
+## `@deepseek-ai/dsh-agentknight-gateway-poc`
+
+Requires: `agents` · `apiProxy` · `sessions` · `sessionQuery` · `webServer`
+
+```ts config-catalog
+/** Configuration for both adapters and the keyless live-session fixture. */
+export interface Config {
+  /** Route prefix for the ApiProxy-backed adapter. */
+  apiProxyPrefix: string
+  /** Route prefix for the direct-service adapter. */
+  directPrefix: string
+  /** Interval between the seed session's balanced synthetic turns. */
+  seedIntervalMs: number
+  /** Stable session id exposed by the example. */
+  seedSessionId: string
+  /** Authorization value shared by both adapters. */
+  token: string
+}
+```
+
+Source: [`packages/examples/agentknight-gateway-poc/src/index.ts:22`](../packages/examples/agentknight-gateway-poc/src/index.ts)
+
 <a id="deepseek-aidsh-attachment-local"></a>
 
 ## `@deepseek-ai/dsh-attachment-local`

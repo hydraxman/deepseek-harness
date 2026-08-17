@@ -1,0 +1,16 @@
+# Patch overlay for `dsh --profile web`. The literal token is public test data;
+# replace it in any deployment outside this loopback-only comparison.
+- id: webserver
+  config:
+    host: 127.0.0.1
+    port: 0
+
+- insert:
+    - id: agentknight-gateway-poc
+      name: '@deepseek-ai/dsh-agentknight-gateway-poc'
+      config:
+        apiProxyPrefix: /agentknight/v1/apiproxy
+        directPrefix: /agentknight/v1/direct
+        seedIntervalMs: 1000
+        seedSessionId: agentknight-poc-session
+        token: agentknight-poc-token
