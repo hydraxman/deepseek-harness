@@ -1,7 +1,7 @@
 {
   "name": "@deepseek-ai/dsh-agentknight-gateway-poc",
   "description": "Runnable comparison of direct Harness-service and ApiProxy-backed AgentKnight gateway plugins",
-  "version": "0.1.0-rc.5",
+  "version": "0.1.0-rc.7",
   "publishConfig": {
     "access": "public"
   },
